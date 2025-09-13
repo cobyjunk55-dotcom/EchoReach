@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>ClientCatch Alpha</title>
+  <style>
+    body {
+      font-family: 'Segoe UI', sans-serif;
+      background: #f4f4f4;
+      margin: 0;
+      padding: 0;
+      text-align: center;
+    }
+    header {
+      background: #2c3e50;
+      color: white;
+      padding: 2rem 1rem;
+    }
+    h1 {
+      margin: 0;
+      font-size: 2.5rem;
+    }
+    p {
+      font-size: 1.2rem;
+      margin-top: 0.5rem;
+    }
+    .container {
+      padding: 2rem;
+    }
+    .button {
+      background: #27ae60;
+      color: white;
+      padding: 1rem 2rem;
+      font-size: 1.2rem;
+      border: none;
+      border-radius: 8px;
+      cursor: pointer;
+      text-decoration: none;
+      display: inline-block;
+      margin: 1rem;
+    }
+    .button:hover {
+      background: #219150;
+    }
+    .section {
+      margin-top: 3rem;
+      max-width: 700px;
+      margin-left: auto;
+      margin-right: auto;
+      text-align: left;
+      font-size: 0.95rem;
+      color: #555;
+    }
+    footer {
+      margin-top: 3rem;
+      font-size: 0.9rem;
+      color: #777;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>ClientCatch Alpha</h1>
+    <p>Helping overlooked businesses turn missed calls into loyal clients</p>
+  </header>
+
+  <div class="container">
+    <h2>💳 Support a Business</h2>
+    <p>Click below to make a secure payment</p>
+    <a class="button" href="https://buy.stripe.com/test_4gwcOe4gD3gZ5gM4gg" target="_blank">Make a Payment</a>
+
+    <h2>📱 Missed Call Auto-Text</h2>
+    <p>Set up Twilio to auto-text missed callers</p>
+    <a class="button" href="https://www.twilio.com/studio" target="_blank">Launch Twilio Studio</a>
+
+    <h2>🔍 Find Businesses That Need Help</h2>
+    <p>Search for long-standing businesses with few reviews</p>
+    <a class="button" href="https://www.manta.com/" target="_blank">Explore Manta Directory</a>
+    <a class="button" href="https://threebestrated.com/" target="_blank">Check ThreeBestRated</a>
+  </div>
+
+  <div class="section">
+    <h3>🛠 How It Works</h3>
+    <ul>
+      <li>Use <strong>Stripe</strong> to collect payments—no backend needed</li>
+      <li>Use <strong>Twilio Studio</strong> to auto-text missed callers: “We are with another client right now, what can we help you with?”</li>
+      <li>Use <strong>Manta</strong> and <strong>ThreeBestRated</strong> to find businesses with low visibility and few reviews</li>
+    </ul>
+    <p>This site is designed to be a launchpad. You can customize it, add business profiles, or even build a dashboard later.</p>
+  </div>
+
+  <footer>
+    &copy; 2025 ClientCatch. Built by coby to make small businesses legendary.
+  </footer>
+</body>
+</html>
